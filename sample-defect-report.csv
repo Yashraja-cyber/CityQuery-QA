@@ -1,0 +1,7 @@
+﻿Check,Expected,Actual,Status
+City row count,6,6,PASS
+Rows with a missing city or state,0,0,PASS
+Duplicate city/state groups,0,0,PASS
+Rows with an invalid population,0,0,PASS
+Houston population,2303000,230300,FAIL
+Total population,18324770,16252070,FAIL
